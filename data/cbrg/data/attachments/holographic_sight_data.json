@@ -1,4 +1,9 @@
 {
+	"scope_data": {
+		"scope_zeroing": [
+			100
+		]
+	},
     "ads": {
         "addend": 0.01667
     }
